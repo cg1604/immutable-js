@@ -8,6 +8,7 @@ Dates are formatted as YYYY-MM-DD.
 
 ## Unreleased
 
+- [TypeScript] Speed up assigning `OrderedMap` and `OrderedSet` to `Map` and `Set`. The ordered types are now intersection aliases and can no longer be augmented as interfaces. Overload utilities such as `ReturnType` may see a base method signature instead of the ordered one.
 - perf(Seq): Improved Seq constructor when object has no symbols https://github.com/immutable-js/immutable-js/pull/2323 by [@g4lb](https://github.com/g4lb)
 - fix(ConcatSeq): return iteratorDone instead of throwing after iterator completes https://github.com/immutable-js/immutable-js/pull/2346 by [SamuelIVX](https://github.com/SamuelIVX)
 
